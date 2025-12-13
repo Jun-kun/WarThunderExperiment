@@ -56,25 +56,25 @@ int main() {
         return 1;
     }
     
-    std::cout << "✓ Overlay window created successfully" << std::endl;
+    std::cout << " Overlay window created successfully" << std::endl;
     
     std::cout << "[3/4] Reading game memory structures..." << std::endl;
     
     // Verify we can read from the game
     uintptr_t gameBase = memory.GetModuleBase("aces.exe");
     if (gameBase == 0) {
-        std::cout << "WARNING: Could not get game base address!" << std::endl;
+        std::cout << " Could not get game base address!" << std::endl;
     } else {
         std::cout << " Game base address: 0x" << std::hex << gameBase << std::dec << std::endl;
     }
     
     std::cout << "[4/4] ESP system ready!" << std::endl;
     std::cout << std::endl;
-    std::cout << "Controls:" << std::endl;
-    std::cout << "  • Press Ctrl+C to exit" << std::endl;
-    std::cout << "  • Overlay is transparent - switch to War Thunder window" << std::endl;
-    std::cout << "  • Red boxes = Enemy vehicles" << std::endl;
-    std::cout << "  • Blue boxes = Friendly vehicles" << std::endl;
+    std::cout << " Controls:" << std::endl;
+    std::cout << " Press Ctrl+C to exit" << std::endl;
+    std::cout << " Overlay is transparent - switch to War Thunder window" << std::endl;
+    std::cout << " Red boxes = Enemy vehicles" << std::endl;
+    std::cout << " Blue boxes = Friendly vehicles" << std::endl;
     std::cout << std::endl;
     std::cout << "Starting ESP loop. Enjoy!" << std::endl;
     
@@ -160,7 +160,7 @@ int main() {
     }
     
     std::cout << std::endl << std::endl;
-    std::cout << "ESP stopped. Cleaning up..." << std::endl;
+    std::cout << "ESP stopped..." << std::endl;
     
     // Cleanup
     overlay.Cleanup();
