@@ -23,9 +23,7 @@ BOOL WINAPI ConsoleHandler(DWORD signal) {
 }
 
 int main() {
-    std::cout << "=== War Thunder External ESP (Educational) ===" << std::endl;
-    std::cout << "Developed for learning purposes only" << std::endl;
-    std::cout << "==============================================" << std::endl << std::endl;
+    std::cout << "=== War Thunder External ESP ===" << std::endl;
     
     // Setup console handler
     SetConsoleCtrlHandler(ConsoleHandler, TRUE);
@@ -44,7 +42,7 @@ int main() {
         return 1;
     }
     
-    std::cout << "✓ Attached to War Thunder process (PID: " << memory.GetProcessId() << ")" << std::endl;
+    std::cout << " Attached to War Thunder process (PID: " << memory.GetProcessId() << ")" << std::endl;
     
     // Initialize overlay
     Overlay overlay;
@@ -67,7 +65,7 @@ int main() {
     if (gameBase == 0) {
         std::cout << "WARNING: Could not get game base address!" << std::endl;
     } else {
-        std::cout << "✓ Game base address: 0x" << std::hex << gameBase << std::dec << std::endl;
+        std::cout << " Game base address: 0x" << std::hex << gameBase << std::dec << std::endl;
     }
     
     std::cout << "[4/4] ESP system ready!" << std::endl;
@@ -78,7 +76,7 @@ int main() {
     std::cout << "  • Red boxes = Enemy vehicles" << std::endl;
     std::cout << "  • Blue boxes = Friendly vehicles" << std::endl;
     std::cout << std::endl;
-    std::cout << "Starting ESP loop..." << std::endl;
+    std::cout << "Starting ESP loop. Enjoy!" << std::endl;
     
     // Performance tracking
     int frameCount = 0;
